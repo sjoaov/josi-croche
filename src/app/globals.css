@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --background: #EADCD8;
+  --foreground: #1A1311;
+  --brand-bg: #EADCD8;
+  --brand-text: #1A1311;
+  --brand-rose: #D17E98;
+  --brand-rose-dark: #9E536E;
+  --brand-rose-light: #E7B5C6;
+  --brand-cream: #F6EFEA;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #EADCD8;
+    --foreground: #1A1311;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  background-image:
+    radial-gradient(800px circle at 12% 0%, rgba(209, 126, 152, 0.08), transparent 55%),
+    radial-gradient(600px circle at 88% 18%, rgba(231, 181, 198, 0.06), transparent 60%),
+    repeating-linear-gradient(0deg, rgba(26, 19, 17, 0.03), rgba(26, 19, 17, 0.03) 1px, transparent 1px, transparent 6px);
+  background-blend-mode: multiply;
+}

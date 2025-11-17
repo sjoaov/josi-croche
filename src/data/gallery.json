@@ -1,0 +1,14 @@
+[
+  {"id":"amigurumi-urso-01","title":"Urso de Crochê","description":"Algodão, 15 cm","category":"amigurumi","tags":["infantil","presente"],"image":"/globe.svg"},
+  {"id":"vestuario-gorro-rosa","title":"Gorro Rosa","description":"Ponto baixo, adulto","category":"vestuario","tags":["adulto","inverno"],"image":"/window.svg"},
+  {"id":"acessorio-eco-bag","title":"Eco Bag","description":"Bolsa reforçada","category":"acessorios","tags":["utilitário","presente"],"image":"/vercel.svg"},
+  {"id":"amigurumi-coelho-02","title":"Coelho de Crochê","description":"Algodão, 18 cm","category":"amigurumi","tags":["infantil"],"image":"/next.svg"},
+  {"id":"amigurumi-urso-02","title":"Urso Caramelo","description":"Algodão, 18 cm","category":"amigurumi","tags":["infantil"],"image":"/file.svg"},
+  {"id":"vestuario-gorro-azul","title":"Gorro Azul","description":"Adulto","category":"vestuario","tags":["adulto"],"image":"/globe.svg"},
+  {"id":"acessorio-pochete","title":"Pochete","description":"Compacta","category":"acessorios","tags":["utilitário"],"image":"/window.svg"},
+  {"id":"amigurumi-coelho-03","title":"Coelho Rosa","description":"Algodão, 16 cm","category":"amigurumi","tags":["infantil"],"image":"/vercel.svg"},
+  {"id":"vestuario-cardigan","title":"Cardigan","description":"Adulto","category":"vestuario","tags":["adulto","inverno"],"image":"/next.svg"},
+  {"id":"acessorio-chaveiro","title":"Chaveiro","description":"Tema infantil","category":"acessorios","tags":["presente"],"image":"/file.svg"},
+  {"id":"amigurumi-gato","title":"Gato","description":"Algodão, 12 cm","category":"amigurumi","tags":["infantil"],"image":"/globe.svg"},
+  {"id":"vestuario-touca","title":"Touca","description":"Adulto","category":"vestuario","tags":["adulto"],"image":"/window.svg"}
+]
